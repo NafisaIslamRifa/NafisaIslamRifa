@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=NafisaIslamRifa&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 # Nafisa Islam Rifa
-MSc Data Science | AI Engineer | PhD Applicant
+MSc Data Science | Data Analyst | PhD Applicant
 
 📍 United Kingdom  
 📧 nafisaislamrifa@gmail.com  
